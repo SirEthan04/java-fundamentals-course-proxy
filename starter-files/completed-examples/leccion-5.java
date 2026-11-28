@@ -1,20 +1,15 @@
 public class Main {
-    static double promedio(int a, int b) {
-        return (a + b) / 2.0;
-    }
-
-    static void mostrar(String alias, double resultado) {
-        System.out.println(alias + " | promedio " + resultado);
-    }
-
-    static boolean alcanza(double valor, double meta) {
-        return valor >= meta;
-    }
-
     public static void main(String[] args) {
-        double valor = promedio(14, 17);
-        mostrar("Sol", valor);
-        mostrar("Mar", promedio(12, 16));
-        System.out.println("¿Llega a 15? " + alcanza(valor, 15));
+        int suma = 0;
+        for (int i = 1; i <= 4; i++) {
+            suma = suma + i;
+            System.out.println("Vuelta " + i + " | suma " + suma);
+        }
+        int quedan = 3;
+        while (quedan > 0) {
+            System.out.println("Quedan " + quedan);
+            quedan--;
+        }
+        System.out.println("Fin");
     }
 }
